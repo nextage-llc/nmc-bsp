@@ -4,6 +4,7 @@
 
 - **HSS:** build scripts are marked executable (`carray.sh`, `d2c.sh`, Kconfiglib, `tools/`), so the HSS builds on Linux from a fresh clone.
 - **Docs:** `docs/nmc-bring-up-guide.pdf` now has photos and screenshots for every step; Step 5B lists the TFTP steps in full; the `serverip`/`ipaddr` example values are corrected.
+- **Docs:** the bring-up guide (NMC-UG-001) is restyled to the Nextage style guide (ISO dates, cleaner cover and footer); no content change.
 
 ## 2026.10.1
 
